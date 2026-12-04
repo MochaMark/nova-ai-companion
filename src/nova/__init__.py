@@ -1,0 +1,1 @@
+"""Nova AI companion package."""
