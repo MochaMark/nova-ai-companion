@@ -23,3 +23,6 @@ venv/
 # Python generated files
 __pycache__/
 *.py[cod]
+
+# Local editor settings
+.vscode/
